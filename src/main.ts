@@ -1,5 +1,6 @@
 import { KeepAwake, KeepAwakePIP } from "./KeepAwake";
 import { PIPElement } from "./PIP";
+import { PWAManager } from "./PWA";
 
 class KeepAwakeApp {
   private keepAwake: KeepAwake;
@@ -288,6 +289,7 @@ class KeepAwakeApp {
 //   });
 // }
 const app = new KeepAwakeApp();
+new PWAManager();
 
 window.addEventListener("beforeunload", () => {
   app.destroy();
